@@ -62,7 +62,7 @@
 <!--tech stack icons-->
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,css,figma,github,html,java,js,mysql,py,tailwind,vscode,php,react,bash,nodejs,laravel&perline=14" />
+    <img src="https://skillicons.dev/icons?i=git,css,figma,github,html,java,js,mysql,py,tailwind,vscode,php,react,nodejs,laravel&perline=14" />
   </a>
 </p>
 
